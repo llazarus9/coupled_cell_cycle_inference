@@ -2,7 +2,7 @@
 
 Code to infer frequencies and coupling using time series data from a growing network of cell-cycle oscillators.
 
-This code accompanies the paper:
+This code accompanies the manuscript:
 "Inference of cell cycle coupling in a growing network of oscillators"
 Authors: Grace McLaughlin, Amy S. Gladfelter, Timothy Elston, Lauren Lazarus, and Maria-Veronica Ciocanel
 
